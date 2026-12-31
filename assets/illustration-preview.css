@@ -1,0 +1,14 @@
+#illustration-compare-bar{background:#f0f7f1;border-bottom:1px solid #c8d9cb;color:#234b36;font-size:14px;line-height:1.45;font-family:inherit}
+#illustration-compare-bar .illustration-compare-inner{max-width:1200px;margin:0 auto;padding:8px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;justify-content:space-between}
+#illustration-compare-bar .illustration-compare-label{font-weight:700}
+#illustration-compare-bar .illustration-compare-controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#illustration-compare-bar button{font:inherit;font-weight:600;color:#235137;border:1px solid #7ca58a;background:#fff;padding:6px 13px;border-radius:6px;cursor:pointer;white-space:nowrap}
+#illustration-compare-bar button[aria-pressed="true"]{background:#286547;color:#fff;border-color:#286547}
+#illustration-compare-bar button:focus-visible{outline:3px solid #a46b26;outline-offset:2px}
+.illustration-original{display:block;margin-top:.4rem;color:#286547;text-decoration:underline;font-size:.9rem}
+.illustration-original[hidden]{display:none!important}
+@media(max-width:650px){#illustration-compare-bar .illustration-compare-inner{justify-content:center;padding:8px 10px;gap:5px 12px}}
+
+/* Avoid repeating a generic decorative image in historical article detail pages. */
+html:not([data-comparison-mode="photo"]) .archive-article-lead .archive-article-hero{display:none!important}
+html:not([data-comparison-mode="photo"]) .archive-article-lead .lead-grid{grid-template-columns:minmax(0,1fr)}
